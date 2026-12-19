@@ -1,4 +1,4 @@
-const V='khizana-c26be14eca';
+const V='khizana-6d45b14596';
 self.addEventListener('install',()=>self.skipWaiting());
 // other sites on the same address keep their own storage: touch only caches named khizana-
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V&&x.startsWith('khizana-')).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
