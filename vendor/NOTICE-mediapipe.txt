@@ -1,0 +1,1 @@
+vision_bundle.js, vision_wasm_internal.* and models/: MediaPipe by Google, Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0). Bundled unmodified apart from file names.
