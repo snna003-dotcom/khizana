@@ -280,4 +280,4 @@ stage=Stage($('#mirror'),{onTap:tapped});
   }catch(e){ console.error(e); toast('التخزين مسكّر بهالمتصفح، ما رح ينحفظ شي'); }
   drawTemp(); drawTray(); await setBody(S.bodyId); document.documentElement.dataset.ready=1;
 })();
-if('serviceWorker' in navigator&&!window.Android&&(!location.port||location.search==='?sw')) navigator.serviceWorker.register('sw.js').catch(()=>{});
+if(!window.Android&&(!location.port||location.search==='?sw')) import('./offline.js');
